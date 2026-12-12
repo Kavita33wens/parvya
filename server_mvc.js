@@ -13,7 +13,7 @@ app.use(cors());
 
 // File upload middleware — only once
 
-
+app.use(cors({ origin:"https://frontend-parvya.vercel.app",credentials:true }));
 app.use(fileUpload());
 
 app.use(express.urlencoded({ extended: true }));
